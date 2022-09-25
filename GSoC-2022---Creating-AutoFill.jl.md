@@ -54,5 +54,5 @@ Immediate prossibilities for improvement (Also present in the project README) -
 
 Aside from the above, on a higher level - 
 
-- Implementation of a general purpose program synthesis engine (such as [PROSE]()) in Julia.
+- Implementation of a general purpose program synthesis engine (such as [PROSE](https://www.microsoft.com/en-us/research/project/prose-framework/)) in Julia.
 - Creating a holistic toolkit for automated data-manipulation and data-extraction.
